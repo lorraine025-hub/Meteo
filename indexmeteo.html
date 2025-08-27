@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Météo </title>
+<link rel="stylesheet" href="stylemeteo.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Application Météo</h1>
+        </header>
+        
+        <div class="search-container">
+            <input type="text" id="city-input" placeholder="Entrez le nom d'une ville...">
+            <button id="search-btn">Rechercher</button>
+        </div>
+        
+        <div class="loading" id="loading">
+            <div class="loader"></div>
+            <p>Chargement des données météo...</p>
+        </div>
+        
+        <div class="error-container" id="error-container">
+            <div class="error" id="error-message"></div>
+        </div>
+        
+        <div class="weather-container" id="weather-container">
+            <div class="weather-icon">
+                <img id="weather-icon" src="" alt="Icône météo">
+            </div>
+            <h2 id="city-name"></h2>
+            <div class="temperature" id="temperature"></div>
+            <div class="description" id="description"></div>
+            
+            <div class="details">
+                <div class="detail-card">
+                    <h3>Humidité</h3>
+                    <p id="humidity"></p>
+                </div>
+                <div class="detail-card">
+                    <h3>Vent</h3>
+                    <p id="wind"></p>
+                </div>
+                <div class="detail-card">
+                    <h3>Pression</h3>
+                    <p id="pressure"></p>
+                </div>
+                <div class="detail-card">
+                    <h3>Ressenti</h3>
+                    <p id="feels-like"></p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Données météo fournies par <a href="https://openweathermap.org/" target="_blank">OpenWeatherMap</a></p>
+        </footer>
+    </div>
+
+    <script src="scriptmeteo.js"></script>
+</body>
+</html>
